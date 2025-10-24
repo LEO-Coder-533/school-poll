@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>استفتاء مدرسي</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <h1 class="add">استفتاء مدرسة الأقباط الإعدادية بنين</h1>
+  <div class="container">
+    <h1>عزيزي الطالب، يرجى ملئ هذا الاستفتاء</h1>
+
+    <form id="pollForm">
+  <label>الاسم:</label>
+  <input type="text" id="name" required />
+
+  <label>الصف:</label>
+  <select id="grade" required>
+    <option value="">اختر الصف</option>
+    <option value="الأول">الأول</option>
+    <option value="الثاني">الثاني</option>
+    <option value="الثالث">الثالث</option>
+  </select>
+
+
+    <label>الفصل:</label>
+  <input type="text" id="class" required />
+
+
+  <label>اسم المعلم:</label>
+  <input type="text" id="teacher" required />
+
+  <label>اسم المادة:</label>
+  <input type="text" id="subject" required />
+
+  <label>ما تقييمك للمدرس؟</label>
+  <select id="rating" required>
+    <option value="">اختر التقييم</option>
+    <option value="ممتاز">ممتاز</option>
+    <option value="جيد جدًا">جيد جدًا</option>
+    <option value="جيد">جيد</option>
+    <option value="ضعيف">ضعيف</option>
+  </select>
+
+  <label>لماذا اخترت هذا التقييم؟</label>
+  <textarea id="reason" placeholder="اكتب السبب..." required></textarea>
+
+  <button type="submit">إرسال</button>
+</form>
+
+
+    <p id="status"></p>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
